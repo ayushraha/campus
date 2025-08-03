@@ -1,0 +1,27 @@
+/* src/styles/component.css */
+.component-box {
+  background: #f9f9ff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin: 20px 0;
+}
+
+.component-box h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.component-box ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+.component-box button {
+  padding: 10px 20px;
+  background-color: #0a74da;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

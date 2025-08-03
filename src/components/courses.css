@@ -1,0 +1,38 @@
+/* src/components/courses.css */
+
+.courses-container {
+  padding: 20px;
+  background-color: #f8f8f8;
+  border-radius: 8px;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.courses-container h3 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.video-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+.video-wrapper iframe {
+  border: none;
+  width: 280px; /* reduced width */
+  height: 158px; /* maintains 16:9 aspect ratio */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.video-wrapper iframe:hover {
+  transform: scale(1.03);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,66 @@
+/* src/styles/resumeMaker.css */
+
+.resume-maker {
+  max-width: 800px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 40px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.resume-maker h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  font-size: 28px;
+}
+
+.resume-maker form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.resume-maker input,
+.resume-maker textarea {
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s ease;
+}
+
+.resume-maker input:focus,
+.resume-maker textarea:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+.resume-maker textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.resume-maker button {
+  padding: 12px;
+  background-color: #2980b9;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.resume-maker button:hover {
+  background-color: #1f618d;
+}
+
+@media screen and (max-width: 600px) {
+  .resume-maker {
+    padding: 20px;
+  }
+}
